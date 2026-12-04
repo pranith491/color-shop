@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f6c945">
+  <title>bicky_nani_021 shop | Color Studio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="paint-drip"></div>
+  <header class="site-header">
+    <a class="brand" href="#home"><span class="brand-mark">b</span><span>bicky_nani_021 <small>COLOR STUDIO</small></span></a>
+    <nav><a href="#home">Home</a><a href="#colors">Color Collection</a><a href="#about">About</a><a href="#booking">Book a Color</a></nav>
+    <a class="header-cta" href="#booking">Let's paint <span>↗</span></a>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow"><span></span> COLOR YOUR WORLD</p>
+        <h1>Make every wall<br>feel like <em>you.</em></h1>
+        <p class="hero-text">Find your shade, feel the finish, and book your favorite colors with bicky_nani_021 shop.</p>
+        <div class="hero-actions"><a class="primary-btn" href="#colors">Explore colors <span>→</span></a><a class="text-link" href="#about">Discover our studio</a></div>
+        <div class="hero-note"><div class="mini-swatches"><i></i><i></i><i></i><i></i></div><span>Beautiful shades. Thoughtful spaces.</span></div>
+      </div>
+      <div class="hero-art">
+        <div class="sun-disc"></div>
+        <div class="hero-image-wrap"><img src="assets/hero-room.svg" alt="Illustration of a warm yellow painted room"></div>
+        <div class="floating-tag"><span class="tag-dot"></span><span><b>Shade of the day</b><small>Sunlit Yellow · BN-01</small></span></div>
+        <div class="paint-splash splash-one"></div><div class="paint-splash splash-two"></div>
+      </div>
+    </section>
+
+    <section class="ticker"><span>COLOR IS A FEELING</span><b>✳</b><span>MAKE SPACE FOR JOY</span><b>✳</b><span>FIND YOUR PERFECT SHADE</span><b>✳</b></section>
+
+    <section class="collection section" id="colors">
+      <div class="section-heading"><div><p class="eyebrow">THE COLOR LIBRARY</p><h2>Pick your <em>palette.</em></h2></div><p>Six carefully picked shades, ready to bring a fresh mood to your space.</p></div>
+      <div id="colorGrid" class="color-grid"><div class="loading">Loading our color collection…</div></div>
+    </section>
+
+    <section class="booking-section section" id="booking">
+      <div class="booking-intro"><p class="eyebrow">YOUR SHADE, YOUR SPACE</p><h2>Let's make it<br><em>happen.</em></h2><p>Choose a color and send your booking. We'll keep your request safely in our booking database.</p>
+        <div class="booking-perks"><div><span>01</span><p><b>Choose a shade</b><small>Explore our curated palette</small></p></div><div><span>02</span><p><b>Pick your date</b><small>Tell us when you need it</small></p></div><div><span>03</span><p><b>You're booked</b><small>Get your booking reference</small></p></div></div>
+      </div>
+      <form id="bookingForm" class="booking-form">
+        <div class="form-top"><div><p class="eyebrow">BOOKING FORM</p><h3>Reserve your color</h3></div><span class="form-stamp">BN / 021</span></div>
+        <div class="form-grid">
+          <label>Full name<input name="customerName" placeholder="Your name" maxlength="100" required></label>
+          <label>Phone number<input name="phone" placeholder="Your contact number" maxlength="20" required></label>
+          <label class="full">Email address <small>(optional)</small><input name="email" type="email" placeholder="you@example.com"></label>
+          <label class="full">Choose a color<select name="colorId" id="colorSelect" required><option value="">Select your shade</option></select></label>
+          <label>Quantity<input name="quantity" type="number" min="1" max="100" value="1" required></label>
+          <label>Booking date<input name="bookingDate" id="bookingDate" type="date" required></label>
+          <label class="full">Delivery / service address<textarea name="address" rows="2" placeholder="Enter your complete address" maxlength="500" required></textarea></label>
+          <label class="full">Extra notes <small>(optional)</small><textarea name="notes" rows="2" placeholder="Any special request?" maxlength="1000"></textarea></label>
+        </div>
+        <div class="price-line"><span>Estimated total</span><strong id="totalPrice">₹0</strong></div>
+        <button class="submit-btn" type="submit">Confirm booking <span>↗</span></button>
+        <p class="form-message" id="formMessage" role="status"></p>
+        <p class="secure-note">Your booking details are saved securely in the shop database.</p>
+      </form>
+    </section>
+
+    <section class="about section" id="about"><div class="about-art"><img src="assets/color-pots.svg" alt="Illustrated paint pots in a range of colors"></div><div><p class="eyebrow">A LITTLE ABOUT US</p><h2>Good colors.<br><em>Good energy.</em></h2><p>At bicky_nani_021 shop, we believe a little color can change the feeling of a whole room. Browse our shades, choose what feels right, and book with ease.</p><a class="text-link" href="#colors">Find your shade →</a></div></section>
+  </main>
+
+  <footer><a class="brand footer-brand" href="#home"><span class="brand-mark">b</span><span>bicky_nani_021 <small>COLOR STUDIO</small></span></a><p>Paint a little happiness into every day.</p><span>© 2026 bicky_nani_021 shop</span></footer>
+  <script src="js/app.js"></script>
+</body>
+</html>

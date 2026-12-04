@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 650 440">
+<defs><linearGradient id="wall" x2="0" y2="1"><stop stop-color="#ffe8a2"/><stop offset="1" stop-color="#f3cb67"/></linearGradient><linearGradient id="floor" x2="0" y2="1"><stop stop-color="#d6a85b"/><stop offset="1" stop-color="#b9853e"/></linearGradient></defs>
+<path d="M55 30H595V345H55Z" fill="url(#wall)"/><path d="M55 345H595V405H55Z" fill="url(#floor)"/><path d="M55 345H595" stroke="#fff0c5" stroke-width="8"/>
+<rect x="105" y="82" width="180" height="190" rx="4" fill="#fff8e6"/><rect x="118" y="95" width="154" height="164" fill="#8fc1c5"/><path d="M195 95V259M118 177H272" stroke="#fff8e6" stroke-width="8"/><path d="M118 95L195 177L272 95" fill="#b5d9d7" opacity=".5"/>
+<rect x="365" y="100" width="145" height="245" rx="3" fill="#f8e9c7"/><rect x="379" y="114" width="117" height="215" fill="#d4a24a"/><path d="M379 220H496" stroke="#f9e7bd" stroke-width="5"/>
+<path d="M325 345V270" stroke="#80613d" stroke-width="7"/><path d="M325 290C270 270 278 225 305 228C324 230 325 261 325 261C333 224 376 218 382 244C389 272 350 287 325 290Z" fill="#71845e"/><path d="M325 320C290 309 285 276 304 272C319 269 325 292 325 292C335 269 363 268 369 285C377 305 345 319 325 320Z" fill="#8fa276"/>
+<path d="M250 345H410L385 390H275Z" fill="#b96d49"/><path d="M265 345H395L385 360H275Z" fill="#d68b61"/>
+<circle cx="545" cy="72" r="27" fill="#fff2c4"/><path d="M0 405H650" stroke="#a9793e" stroke-width="3"/>
+</svg>
